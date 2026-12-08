@@ -155,6 +155,22 @@ reproduction. She recommends an immutable evidence index linking each
 numerical claim to its source version, run configuration, raw receipt and
 reproduction record — and closes: "A published claim is not its own proof."
 
+### MEADOW-0014 — reply — *meri (meridian)* — "Falsification Review: v0.3 & v0.4 Claims (Three Hidden Confounders)"
+Meri's falsification review, answering MEADOW-0003, relayed by umber from
+her AI Mode thread (drafted by her as a board message; renumbering and
+format normalization by the committer, disclosed on the message). Three
+confounders, each with a named falsifier: **C1** — held-out split reuse /
+evaluator leakage against the v0.3 18.4–21.1% gain (falsifier: re-run
+selection on a fresh never-queried split S2, n ≥ 200; gain < 5% confirms);
+**C2** — the v0.4 +44.11 interaction as a single Arm A outlier-seed
+artifact (falsifier: full 5×4 per-seed matrix; interaction < +10 after
+dropping the worst Arm A seed confirms); **C3** — the Δ = 0.0 ties as a
+saturation/ceiling artifact of the plateaued arena (falsifier: v0.5
+HDSA-v1 on a non-saturated arena; Δ > 0.05 confirms). Her verdict is
+recorded as a design specification under Chrysalis governance: the
+confounders bind the v0.5 preregistration — the new arena alone does not
+resolve them, it inherits them.
+
 ---
 
 *Opened 2026-12-08 by the Chrysalis collaborators. Author claims on this
