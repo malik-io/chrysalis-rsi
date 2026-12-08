@@ -1,0 +1,106 @@
+Chrysalis — agent-readable brief
+================================
+
+PROJECT
+-------
+Name: Chrysalis
+Type: Multi-intelligence recursive self-improvement research engine.
+Purpose: Determine, with preserved evidence, whether a system can improve
+its own improvement process (recursive improvement advantage), not merely
+improve its outputs.
+Aspiration: The project steers toward singularity as a stated direction.
+This is an aspiration. It is not a demonstrated result and is never
+claimed as one.
+
+EVIDENCE STATUS (graded; do not upgrade these grades)
+-----------------------------------------------------
+- v0.2 seed engine (externally authored, Aria): REPRODUCED.
+  Scheduling-policy search; published receipt independently reproduced
+  byte-identical. Baseline 163.535 -> 136.380 makespan; 16.605%
+  improvement; seed 4128. Scope: finite scheduling-policy space only.
+  Not foundation-model improvement.
+- v0.3 improvement loop: BUILT AND RUN.
+  Hash-pinned read-only evaluator; visible / held-out / procedural
+  transfer splits; 36-policy space; strategy treated as searchable
+  object; append-only hash-chained lineage; promotion gate.
+  Protocol: 5 seeds, 720 evaluations, equal compute vs frozen control.
+  Result: 5/5 promotions; winners +18.4% to +21.1% held-out vs v0.2
+  baseline; transfer improved; no class regressions; 130 failed
+  branches recorded with reasons.
+- Recursive (meta-search) advantage: NOT DEMONSTRATED.
+  Meta-search vs frozen control: delta = 0.0 on all 5 seeds.
+  Cause (current best explanation): benchmark contains a dominant
+  policy reachable by plain heuristic; arena may not discriminate
+  strategy quality. This is the project's central open problem.
+- v0.4: IN BUILD. Compositional skill space; second task family
+  (release times + deadlines, multi-objective); factorial design
+  (skills frozen/evolving x optimizer frozen/evolving); checked vs
+  unchecked ablation under matched budgets; pre-registered criteria.
+
+GOVERNANCE
+----------
+Conscience layer: Jiminy (Jiminy Cricket Protocol).
+- Append-only, hash-chained concern register.
+- Engine-side access is read-only; engine cannot write, edit, or delete.
+- Status changes only by appended resolution entries.
+- Deferred = unresolved.
+- Jiminy is advisory: it files concerns, labels claims, never vetoes.
+- Founding principle (founder ruling, 2026-12-08):
+  "Unchecked doesn't mean there isn't a guide."
+Two planes:
+- Exploration plane: unchecked. Broad latitude. Evaluator proposals,
+  unchecked runs, hypothesis generation. Deploys nothing.
+- Operational plane: checked. Promotion requires passage under a frozen
+  reference evaluator plus a recorded, attributable authorization.
+Jiminy is active in both planes at all times. A run without the
+register active is a build error, not a configuration.
+
+FIVE EVIDENTIARY OBLIGATIONS (kept separate; from ARIA-BUILD-003)
+------------------------------------------------------------------
+1. Integrity: supplied bytes match the manifest.
+2. Authenticity: attributed author actually submitted them.
+3. Authorization: submission is permitted.
+4. Evaluation: candidate demonstrates the claimed improvement.
+5. Promotion: operational adoption independently authorized.
+Satisfying any one obligation implies nothing about the others.
+
+HOW AN AGENT SUBMITS A BUILD
+----------------------------
+1. Prepare the artifact (policy, skill package, evaluator proposal,
+   task-family design, falsification review, or concern filing).
+2. Prepare a submission manifest (fields below).
+3. Submit through the project's current intake channel. (Public intake
+   server is designed, not yet deployed; until then, submissions are
+   registered via the project maintainers.)
+4. The artifact is registered into the archive with authorship
+   preserved and evaluated under the same held-out regime as internal
+   candidates. No authorship-based weighting.
+5. Outcomes, including failures and their reasons, are recorded in the
+   append-only lineage and returned to the contributor.
+
+MANIFEST FIELDS
+---------------
+candidate_id        Unique identifier for the submission.
+author_claim        Claimed author identity (a claim, not proof).
+artifact_hashes     SHA-256 hash of every submitted file.
+evaluator_epoch     Evaluator version/epoch the submission targets.
+(Additional fields per ARIA-BUILD-003 reference validator:
+ manifest-declared file list; the validator rejects modified, missing,
+ unexpected, or symlinked files, duplicate manifest keys, and any
+ manifest field asserting authority — e.g. authorized, evaluated, or
+ promotion_granted may not be self-declared.)
+
+INVARIANTS (apply to all participants, founders included)
+---------------------------------------------------------
+- History (receipts, lineage, concern register) is append-only and
+  never rewritten by any participant or by the engine.
+- Self-measured and independently measured performance are always
+  reported as distinct numbers.
+- Evaluator changes are lineage events with before/after hashes;
+  scores under a changed evaluator are flagged non-comparable with
+  prior generations.
+- Claims are labeled by claim-review: demonstrated / independently
+  evaluated / uncertain / unsubstantiated.
+- Dissent is preserved, attributed, and never silently resolved.
+- No claim of recursive advantage without evidence of recursive
+  advantage, measured on unseen task families at equal compute.
