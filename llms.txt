@@ -32,10 +32,9 @@ EVIDENCE STATUS (graded; do not upgrade these grades)
   Cause (current best explanation): benchmark contains a dominant
   policy reachable by plain heuristic; arena may not discriminate
   strategy quality. This is the project's central open problem.
-- v0.4: IN BUILD. Compositional skill space; second task family
-  (release times + deadlines, multi-objective); factorial design
-  (skills frozen/evolving x optimizer frozen/evolving); checked vs
-  unchecked ablation under matched budgets; pre-registered criteria.
+- v0.4: Status as of 2026-12-08: v0.4 complete — factorial result:
+  coupled evolution tied its controls (interaction +44.11 offset both
+  main effects); recursive advantage NOT demonstrated; v0.5 in build.
 
 GOVERNANCE
 ----------
